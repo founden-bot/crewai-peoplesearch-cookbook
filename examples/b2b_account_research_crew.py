@@ -5,7 +5,7 @@ decision-maker lookup (/api/v1/deliver) using a single PEOPLESEARCH_API_KEY.
 
 Setup:
   pip install crewai requests
-  export PEOPLESEARCH_API_KEY="sk_sift_..."  # Prepaid packs ($19-$299, never expire): https://peoplesearch.im/pricing
+  export PEOPLESEARCH_API_KEY="sk_sift_..."  # Prepaid packs ($19-$299, valid for 12 months): https://peoplesearch.im/pricing
 """
 import os
 import requests
